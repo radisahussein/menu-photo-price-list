@@ -67,6 +67,7 @@ export function renderPage(env: Env, nonce: string): string {
 <p id="band" class="note"></p>
 <p id="count" class="count"></p>
 <button id="copy" type="button" class="btn primary">Copy as Cheap Eats price list</button>
+<p id="copied" role="status" aria-live="polite"></p>
 </div>
 </section>
 <section aria-labelledby="board">
@@ -112,7 +113,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
 .btn{display:inline-block;font:inherit;font-size:15px;padding:10px 16px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
 .btn.primary{background:var(--ink);color:var(--bg);font-weight:650}.btn.ghost{border-color:var(--line)}
 .btn:disabled,.btn.off{opacity:.45;cursor:not-allowed}#file:focus-visible+label{outline:2px solid var(--ink);outline-offset:2px}
-#status{min-height:1.5rem;margin:.4rem 0}#status.error{color:var(--bad)}
+#status,#copied{min-height:1.5rem;margin:.4rem 0}#status.error,#copied.error{color:var(--bad)}
 #preview canvas{max-width:100%;height:auto;border:1px solid var(--ink);border-radius:6px;margin:.6rem 0}
 .lines{list-style:none;padding:0;margin:.6rem 0}.lines li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
 .lines input{margin-top:.35rem;width:1.1rem;height:1.1rem;flex:none;accent-color:var(--ink)}.lines label{flex:1;min-width:0}
@@ -135,7 +136,7 @@ var $=function(id){return document.getElementById(id)};
 var file=null,bitmap=null,turn=0,pending=null,busy=false;
 var BANDS=['under Rp 20.000','Rp 20.000 to 49.999','Rp 50.000 to 99.999','Rp 100.000 and over'];
 function lock(on){busy=on;$('file').disabled=on;$('turn').disabled=on||!bitmap;$('read').disabled=on||!bitmap;document.querySelector('label[for=file]').classList.toggle('off',on)}
-function say(t,err){var s=$('status');s.textContent=t;s.className=err?'error':''}
+function say(t,err,id){var s=$(id||'status');s.textContent=t;s.className=err?'error':''}
 function token(){
   return new Promise(function(res,rej){
     if(!window.turnstile||!cfg.sitekey){rej(new Error('The human check did not load. Reload the page.'));return}
@@ -218,13 +219,13 @@ function chosen(){return Array.prototype.filter.call($('lines').querySelectorAll
 function count(){
   var n=chosen().length,el=$('count'),over=n>cfg.limit;
   el.textContent=n+' of '+cfg.limit+' characters'+(over?': too long for Cheap Eats. Untick some lines.':'');
-  el.className='count'+(over?' over':'');$('copy').disabled=over||n===0;
+  say('',false,'copied');el.className='count'+(over?' over':'');$('copy').disabled=over||n===0;
 }
 $('copy').addEventListener('click',function(){
   var t=chosen();
-  var ok=function(){say('Copied. Paste it into the price list in Cheap Eats.')};
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){say('Copy failed. Select the lines and copy them yourself.',true)})}
-  else say('Copy is not available in this browser.',true);
+  var ok=function(){say('Copied. Paste it into the price list in Cheap Eats.',false,'copied')};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){say('Copy failed. Select the lines and copy them yourself.',true,'copied')})}
+  else say('Copy is not available in this browser.',true,'copied');
 });
 })();
 `;
