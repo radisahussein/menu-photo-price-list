@@ -1,0 +1,12 @@
+{
+ "answer": {
+  "is_menu": false,
+  "orientation": "upright",
+  "items": []
+ },
+ "seconds": 17.628,
+ "inputTokens": 490,
+ "outputTokens": 28,
+ "units": 7,
+ "rawText": "\"{\\n  \\\"is_menu\\\": false,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": []\\n}\""
+}

@@ -1,0 +1,14 @@
+{
+ "answer": {
+  "is_menu": false,
+  "items": [],
+  "orientation": "upright"
+ },
+ "truncated": false,
+ "at": "2026-12-27T08:22:05.150Z",
+ "seconds": 6.519,
+ "inputTokens": 2095,
+ "outputTokens": 24,
+ "units": 54,
+ "rawText": "\"{\\n  \\\"is_menu\\\": false,\\n  \\\"items\\\": []\\n  , \\\"orientation\\\": \\\"upright\\\"\\n}\""
+}

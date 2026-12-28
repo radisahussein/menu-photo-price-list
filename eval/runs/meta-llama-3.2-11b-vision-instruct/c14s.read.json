@@ -1,0 +1,9 @@
+{
+ "error": "model answer has no JSON object",
+ "at": "2026-12-28T04:19:49.902Z",
+ "seconds": 7.333,
+ "rawText": "\"The image shows a menu with various items and their prices. Here is the list of items:\\n\\n* Soto Daging + Lontong: Rp. 15.000\\n* Soto Daging + Nasi: Rp. 15.000\\n* Sate Kuda + Lontong: Rp. 15.000\\n* Sate Kuda + Nasi: Rp. 15.000\\n* Soto Ayam + Lontong: Rp. 13.000\\n* Soto Ayam + Nasi: Rp. 13.000\\n* Soto Tangkar + Lontong: Rp. 13.000\\n* Soto Tangkar + Nasi: Rp. 13.000\\n* Soto Kuali: Rp. 12.000\\n* Soto Daging: Rp. 10.000\\n* Soto Ayam: Rp. 10.000\\n* Soto Tangkar: Rp. 10.000\\n\\nAll items are food. The orientation of the text is upright.\"",
+ "inputTokens": 6613,
+ "outputTokens": 217,
+ "units": 43
+}

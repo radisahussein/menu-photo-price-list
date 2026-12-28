@@ -1,0 +1,9 @@
+{
+ "error": "model answer has no JSON object",
+ "at": "2026-12-27T08:27:43.040Z",
+ "seconds": 9.258,
+ "rawText": "\"The image shows a menu or price list at an Indonesian food stall (warung). The menu items are:\\n\\n- \\\"BAKSO.\\\" - \\\"Rp.\\\" - \\\"food\\\"\\n- \\\"ES CAMPUR.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"ES JUS.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"ES TEH.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"ES JERUK.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"ES KELAPA.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"KOPI SUSU.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"KOPI.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"TEH MANIS.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"SODA SUSU.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"FANTA.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"SPRITE.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n- \\\"COCA COLA.\\\" - \\\"Rp.\\\" - \\\"drink\\\"\\n\\nThe orientation of the text is \\\"upright\\\". The image is a menu.\"",
+ "inputTokens": 6613,
+ "outputTokens": 226,
+ "units": 44
+}

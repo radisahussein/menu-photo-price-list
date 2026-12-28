@@ -1,0 +1,19 @@
+{
+  "name": "menu-photo-price-list",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit && node scripts/build-scoreboard.mjs --check && vitest run",
+    "test": "vitest run",
+    "dev": "wrangler dev",
+    "eval": "node scripts/eval.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.23.0",
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "esbuild": "^0.28.1",
+    "typescript": "^7.1.2",
+    "vitest": "4.1",
+    "wrangler": "^4.177.0"
+  }
+}

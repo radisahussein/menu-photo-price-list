@@ -1,0 +1,38 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Nasi Ayam",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Ayam",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Ayam",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Sayur Daging",
+    "price": "10rb",
+    "kind": "food"
+   },
+   {
+    "item": "Sayur Daging",
+    "price": "10rb",
+    "kind": "food"
+   }
+  ]
+ },
+ "seconds": 22.998,
+ "inputTokens": 490,
+ "outputTokens": 203,
+ "units": 17,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Nasi Ayam\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Ayam\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Ayam\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sayur Daging\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sayur Daging\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    }\\n  ]\\n}\""
+}

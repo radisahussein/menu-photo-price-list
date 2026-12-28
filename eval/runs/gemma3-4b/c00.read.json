@@ -1,0 +1,78 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "rotated_cw",
+  "items": [
+   {
+    "item": "BAKSO",
+    "price": "Rp",
+    "kind": "food"
+   },
+   {
+    "item": "ES CAMPUR",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "ES JUS",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "ES TEH",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "ES JERUK",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "ES KELAPA",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "KOPI SUSU",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "KOPI",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "TEH MANIS",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "SODA SUSU",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "FANTA",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "SPRITE",
+    "price": "Rp",
+    "kind": "drink"
+   },
+   {
+    "item": "COCACOLA",
+    "price": "Rp",
+    "kind": "drink"
+   }
+  ]
+ },
+ "seconds": 18.109,
+ "inputTokens": 490,
+ "outputTokens": 450,
+ "units": 33,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"rotated_cw\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"BAKSO\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES CAMPUR\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES JUS\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES TEH\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES JERUK\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES KELAPA\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KOPI SUSU\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KOPI\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"TEH MANIS\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"SODA SUSU\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"FANTA\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"SPRITE\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"COCACOLA\\\",\\n      \\\"price\\\": \\\"Rp\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    }\\n  ]\\n}\""
+}

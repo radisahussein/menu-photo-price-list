@@ -1,0 +1,80 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "1. BAKSO.",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "2. ES CAMPUR.",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "3. ES JUS.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "4. ES TEH.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "5. ES JERUK.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "6. ES KELAPA.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "7. KOPI SUSU.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "8. KOPI.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "9. TEH MANIS.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "10. SODA SUSU.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "11. FANTA.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "12. SPRITE.",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "13. COCA COLA.",
+    "price": null,
+    "kind": "drink"
+   }
+  ]
+ },
+ "truncated": false,
+ "at": "2026-12-27T08:11:45.629Z",
+ "seconds": 12.718,
+ "inputTokens": 491,
+ "outputTokens": 465,
+ "units": 18,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"1. BAKSO.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"2. ES CAMPUR.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"3. ES JUS.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"4. ES TEH.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"5. ES JERUK.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"6. ES KELAPA.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"7. KOPI SUSU.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"8. KOPI.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"9. TEH MANIS.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"10. SODA SUSU.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"11. FANTA.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"12. SPRITE.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"13. COCA COLA.\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    }\\n  ]\\n}\""
+}

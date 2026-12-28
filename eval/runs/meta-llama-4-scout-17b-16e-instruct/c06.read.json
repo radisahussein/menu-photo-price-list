@@ -1,0 +1,60 @@
+{
+ "answer": {
+  "is_menu": true,
+  "items": [
+   {
+    "item": "PINDANG PATIN",
+    "kind": "food",
+    "price": "Rp. 25.000"
+   },
+   {
+    "item": "PINDANG PATIN SUNGAI BADAN/BUNTUT",
+    "kind": "food",
+    "price": "Rp. 70.000"
+   },
+   {
+    "item": "PINDANG BAUNG BADAN/BUNTUT",
+    "kind": "food",
+    "price": "Rp. 50.000"
+   },
+   {
+    "item": "PINDANG GABUS BADAN/BUNTUT",
+    "kind": "food",
+    "price": "Rp. 50.000"
+   },
+   {
+    "item": "PINDANG TAPA BADAN/BUNTUT",
+    "kind": "food",
+    "price": "Rp. 70.000"
+   },
+   {
+    "item": "PINDANG SERANGAT BADAN/BUNTUT",
+    "kind": "food",
+    "price": "Rp. 70.000"
+   },
+   {
+    "item": "PINDANG TULANG",
+    "kind": "food",
+    "price": "Rp. 40.000"
+   },
+   {
+    "item": "PINDANG UDANG",
+    "kind": "food",
+    "price": null
+   },
+   {
+    "item": "PINDANG TEMBAKANG",
+    "kind": "food",
+    "price": null
+   }
+  ],
+  "orientation": "upright"
+ },
+ "truncated": false,
+ "at": "2026-12-27T08:18:50.278Z",
+ "seconds": 16.142,
+ "inputTokens": 2095,
+ "outputTokens": 352,
+ "units": 79,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"PINDANG PATIN\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp. 25.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG PATIN SUNGAI BADAN/BUNTUT\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp. 70.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG BAUNG BADAN/BUNTUT\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp. 50.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG GABUS BADAN/BUNTUT\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp. 50.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG TAPA BADAN/BUNTUT\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp. 70.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG SERANGAT BADAN/BUNTUT\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp. 70.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG TULANG\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp. 40.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG UDANG\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": null\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG TEMBAKANG\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": null\\n    }\\n  ],\\n  \\\"orientation\\\": \\\"upright\\\"\\n}\""
+}

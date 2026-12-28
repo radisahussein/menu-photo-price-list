@@ -1,0 +1,103 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Mie Goreng",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Goreng",
+    "price": "20rb",
+    "kind": "food"
+   },
+   {
+    "item": "Sate Ayam",
+    "price": "10rb",
+    "kind": "food"
+   },
+   {
+    "item": "Gado-Gado",
+    "price": "10rb",
+    "kind": "food"
+   },
+   {
+    "item": "Tahu Goreng",
+    "price": "5rb",
+    "kind": "food"
+   },
+   {
+    "item": "Tempe Goreng",
+    "price": "5rb",
+    "kind": "food"
+   },
+   {
+    "item": "Kerupuk Udang",
+    "price": "5rb",
+    "kind": "other"
+   },
+   {
+    "item": "Mie Instan",
+    "price": "3rb",
+    "kind": "other"
+   },
+   {
+    "item": "Indomie",
+    "price": "3rb",
+    "kind": "other"
+   },
+   {
+    "item": "Sate Lilit",
+    "price": "10rb",
+    "kind": "food"
+   },
+   {
+    "item": "Pepes Ikan",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Bakar",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Mercon",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Ayam",
+    "price": "10rb",
+    "kind": "food"
+   },
+   {
+    "item": "Sayur Asem",
+    "price": "10rb",
+    "kind": "food"
+   },
+   {
+    "item": "Sambal",
+    "price": null,
+    "kind": "other"
+   },
+   {
+    "item": "Mie Kuah",
+    "price": "10rb",
+    "kind": "food"
+   },
+   {
+    "item": "Indomie Kari",
+    "price": "5rb",
+    "kind": "other"
+   }
+  ]
+ },
+ "seconds": 28.055,
+ "inputTokens": 490,
+ "outputTokens": 644,
+ "units": 45,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Mie Goreng\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Goreng\\\",\\n      \\\"price\\\": \\\"20rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Ayam\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Gado-Gado\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Tahu Goreng\\\",\\n      \\\"price\\\": \\\"5rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Tempe Goreng\\\",\\n      \\\"price\\\": \\\"5rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kerupuk Udang\\\",\\n      \\\"price\\\": \\\"5rb\\\",\\n      \\\"kind\\\": \\\"other\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Instan\\\",\\n      \\\"price\\\": \\\"3rb\\\",\\n      \\\"kind\\\": \\\"other\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Indomie\\\",\\n      \\\"price\\\": \\\"3rb\\\",\\n      \\\"kind\\\": \\\"other\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Lilit\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Pepes Ikan\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ayam Bakar\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Mercon\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Ayam\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sayur Asem\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sambal\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"other\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Kuah\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Indomie Kari\\\",\\n      \\\"price\\\": \\\"5rb\\\",\\n      \\\"kind\\\": \\\"other\\\"\\n    }\\n  ]\\n}\""
+}

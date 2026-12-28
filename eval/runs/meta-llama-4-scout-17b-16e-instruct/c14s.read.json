@@ -1,0 +1,75 @@
+{
+ "answer": {
+  "is_menu": true,
+  "items": [
+   {
+    "item": "Soto Daging + Lontong....",
+    "kind": "food",
+    "price": "Rp 15.000"
+   },
+   {
+    "item": "Soto Daging + Nasi.....",
+    "kind": "food",
+    "price": "Rp 15.000"
+   },
+   {
+    "item": "Sate Kambing + Lontong....",
+    "kind": "food",
+    "price": "Rp 15.000"
+   },
+   {
+    "item": "Sate Kambing + Nasi.....",
+    "kind": "food",
+    "price": "Rp 15.000"
+   },
+   {
+    "item": "Soto Ayam + Lontong....",
+    "kind": "food",
+    "price": "Rp 13.000"
+   },
+   {
+    "item": "Soto Ayam + Nasi.....",
+    "kind": "food",
+    "price": "Rp 13.000"
+   },
+   {
+    "item": "Soto Tangkar + Lontong....",
+    "kind": "food",
+    "price": "Rp 13.000"
+   },
+   {
+    "item": "Soto Tangkar + Nasi.....",
+    "kind": "food",
+    "price": "Rp 13.000"
+   },
+   {
+    "item": "Sate Kambing .....",
+    "kind": "food",
+    "price": "Rp 12.000"
+   },
+   {
+    "item": "Soto Daging .....",
+    "kind": "food",
+    "price": "Rp 10.000"
+   },
+   {
+    "item": "Soto Ayam .....",
+    "kind": "food",
+    "price": "Rp 10.000"
+   },
+   {
+    "item": "Soto Tangkar .....",
+    "kind": "food",
+    "price": "Rp 10.000"
+   }
+  ],
+  "orientation": "rotated_ccw"
+ },
+ "truncated": false,
+ "at": "2026-12-27T08:21:11.781Z",
+ "seconds": 55.058,
+ "inputTokens": 2095,
+ "outputTokens": 454,
+ "units": 87,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Soto Daging + Lontong....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 15.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Daging + Nasi.....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 15.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Kambing + Lontong....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 15.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Kambing + Nasi.....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 15.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Ayam + Lontong....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 13.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Ayam + Nasi.....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 13.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Tangkar + Lontong....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 13.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Tangkar + Nasi.....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 13.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Kambing .....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 12.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Daging .....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 10.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Ayam .....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 10.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Tangkar .....\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 10.000\\\"\\n    }\\n  ],\\n  \\\"orientation\\\": \\\"rotated_ccw\\\"\\n}\""
+}

@@ -1,0 +1,265 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Nasgor Telur",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasgor Special",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasgor Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasgor Sapi",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasgor Kambing",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasgor Ikan Teri",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng Special",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng Sapi",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng Kambing",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Kuah Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Kuah Special",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Kuah Sapi",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Kuah Kambing",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kwetiau Goreng Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kwetiau Goreng Special",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kwetiau Goreng Sapi",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kwetiau Goreng Kambing",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kwetiau Kuah Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kwetiau Kuah Special",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kwetiau Kuah Sapi",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kwetiau Kuah Kambing",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Pangsit Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Pangsit Bakso",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Pangsit Goreng",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Pangsit Goreng Tumis",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Pangsit Goreng",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Pangsit Rebus",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Bihun Goreng Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Bihun Goreng Special",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Bihun Goreng Sapi",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Bihun Goreng Kambing",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Bihun Kuah Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Bihun Kuah Special",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Bihun Kuah Sapi",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Bihun Kuah Kambing",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Capeay Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Capeay Special",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Capeay Sapi",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Capeay Kambing",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Puyunghai",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Air Mineral",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "Teh Botol Sosro",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "Es Teh Tawar",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "Es Teh Manis",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "Es Susu",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "Es Cappucino",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "Teh Manis Panas",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "Teh Tawar Panas",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "Kopi Hitam",
+    "price": null,
+    "kind": "drink"
+   }
+  ]
+ },
+ "truncated": true,
+ "at": "2026-12-27T08:22:38.640Z",
+ "seconds": 25.184,
+ "inputTokens": 1274,
+ "outputTokens": 1500,
+ "units": 117,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Nasgor Telur\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasgor Special\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasgor Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasgor Sapi\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasgor Kambing\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasgor Ikan Teri\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng Special\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng Sapi\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng Kambing\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Kuah Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Kuah Special\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Kuah Sapi\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Kuah Kambing\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kwetiau Goreng Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kwetiau Goreng Special\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kwetiau Goreng Sapi\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kwetiau Goreng Kambing\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kwetiau Kuah Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kwetiau Kuah Special\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kwetiau Kuah Sapi\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kwetiau Kuah Kambing\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Pangsit Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Pangsit Bakso\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Pangsit Goreng\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Pangsit Goreng Tumis\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Pangsit Goreng\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Pangsit Rebus\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Bihun Goreng Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Bihun Goreng Special\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Bihun Goreng Sapi\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Bihun Goreng Kambing\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Bihun Kuah Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Bihun Kuah Special\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Bihun Kuah Sapi\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Bihun Kuah Kambing\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Capeay Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Capeay Special\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Capeay Sapi\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Capeay Kambing\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Puyunghai\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Air Mineral\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Teh Botol Sosro\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Teh Tawar\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Teh Manis\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Susu\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Cappucino\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Teh Manis Panas\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Teh Tawar Panas\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kopi Hitam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kopi Susu\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"\""
+}

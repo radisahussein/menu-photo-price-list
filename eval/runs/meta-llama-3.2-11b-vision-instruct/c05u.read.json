@@ -1,0 +1,9 @@
+{
+ "error": "model answer has no JSON object",
+ "at": "2026-12-27T08:29:44.088Z",
+ "seconds": 12.722,
+ "rawText": "\"The image shows a menu or price list for an Indonesian food stall. Here are the items listed:\\n\\n- Sop Tulang: Rp. 40.000\\n- Gulai Pekhos Mujaer: Rp. 40.000\\n- Khamas Ikan Mujair: Rp. 40.000\\n- Tum/ Pepes Ikan Mujair: Rp. 40.000\\n- Ikan Bakar: Rp. 35.000\\n- Ayam Bakar: Rp. 35.000\\n- Ikan Goreng: Rp. 35.000\\n- Ayam Goreng: Rp. 35.000\\n- Ayam Penyet: Rp. 35.000\\n- Lelecap Ikan Mujaer: Rp. 35.000\\n- Sambal Mentah Ikan Mujaer: Rp. 35.000\\n- Cah Kangkung: Rp. 10.000\\n- Tahu Tempe: Rp. 10.000\\n- Jus Al-Pukat: Rp. 10.000\\n- Jus Buah Naga: Rp. 10.000\\n- Es Buah: Rp. 10.000\\n- Ice Capuccino: Rp. 8000\\n- Hot Capuccino: Rp. 8000\\n- Es Jeruk: Rp. 5000\\n- Es Teh: Rp. 5000\\n- Kopi Hitam: Rp. 5000\\n- Kopi Susu: Rp. 5000\\n\\nAll items are listed in the \\\"food\\\" category. The text is oriented \\\"upright\\\".\"",
+ "inputTokens": 6613,
+ "outputTokens": 341,
+ "units": 51
+}

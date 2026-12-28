@@ -1,0 +1,12 @@
+{
+ "answer": {
+  "prices": []
+ },
+ "truncated": false,
+ "at": "2026-12-28T04:13:54.880Z",
+ "seconds": 1.317,
+ "inputTokens": 351,
+ "outputTokens": 6,
+ "units": 4,
+ "rawText": "\"{\\\"prices\\\": []}\""
+}

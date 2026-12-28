@@ -1,0 +1,975 @@
+[
+ {
+  "id": "c00",
+  "file": "photos/c00.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c00"
+  },
+  "is_menu": true,
+  "turn": 0,
+  "tags": [
+   "painted",
+   "no_prices"
+  ],
+  "items": [
+   {
+    "item": "Bakso",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Es Campur",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Es Jus",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Es Teh",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Es Jeruk",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Es Kelapa",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kopi Susu",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kopi",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Teh Manis",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Soda Susu",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Fanta",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Sprite",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Coca Cola",
+    "price": null,
+    "kind": "food"
+   }
+  ]
+ },
+ {
+  "id": "c01",
+  "file": "photos/c01.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c01"
+  },
+  "is_menu": true,
+  "turn": 0,
+  "tags": [
+   "printed",
+   "no_prices",
+   "angle"
+  ],
+  "items": [],
+  "lines": 61
+ },
+ {
+  "id": "c02",
+  "file": "photos/c02.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c02"
+  },
+  "is_menu": true,
+  "turn": 0,
+  "tags": [
+   "printed",
+   "no_prices",
+   "angle"
+  ],
+  "items": [],
+  "lines": 61
+ },
+ {
+  "id": "c05",
+  "file": "photos/c05.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c05"
+  },
+  "is_menu": true,
+  "turn": 270,
+  "tags": [
+   "printed",
+   "glossy",
+   "sideways"
+  ],
+  "items": [
+   {
+    "item": "Sop Tulang",
+    "price": "Rp. 40.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Gulai Pelkhos Mujaer",
+    "price": "Rp. 40.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Khemas Ikan Mujair",
+    "price": "Rp. 40.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Tum/Pepes Ikan Mujair",
+    "price": "Rp. 40.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Bakar",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Bakar",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Goreng",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Goreng",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Penyet",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Lelecap Ikan Mujaer",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Sambal Mentah Ikan Mujaer",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Cah Kangkung",
+    "price": "Rp. 10.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Tahu Tempe",
+    "price": "Rp. 10.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Jus Al-Pukat",
+    "price": "Rp. 10.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Jus Buah Naga",
+    "price": "Rp. 10.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Buah",
+    "price": "Rp. 10.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Ice Capuccino",
+    "price": "Rp. 8.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Hot Capuccino",
+    "price": "Rp. 8.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Jeruk",
+    "price": "Rp. 5.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Teh",
+    "price": "Rp. 5.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Kopi Hitam",
+    "price": "Rp. 5.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Kopi Susu",
+    "price": "Rp. 5.000,-",
+    "kind": "drink"
+   }
+  ]
+ },
+ {
+  "id": "c05u",
+  "file": "photos/c05u.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c05"
+  },
+  "is_menu": true,
+  "turn": 0,
+  "tags": [
+   "printed",
+   "glossy"
+  ],
+  "items": [
+   {
+    "item": "Sop Tulang",
+    "price": "Rp. 40.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Gulai Pelkhos Mujaer",
+    "price": "Rp. 40.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Khemas Ikan Mujair",
+    "price": "Rp. 40.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Tum/Pepes Ikan Mujair",
+    "price": "Rp. 40.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Bakar",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Bakar",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Goreng",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Goreng",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Penyet",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Lelecap Ikan Mujaer",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Sambal Mentah Ikan Mujaer",
+    "price": "Rp. 35.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Cah Kangkung",
+    "price": "Rp. 10.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Tahu Tempe",
+    "price": "Rp. 10.000,-",
+    "kind": "food"
+   },
+   {
+    "item": "Jus Al-Pukat",
+    "price": "Rp. 10.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Jus Buah Naga",
+    "price": "Rp. 10.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Buah",
+    "price": "Rp. 10.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Ice Capuccino",
+    "price": "Rp. 8.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Hot Capuccino",
+    "price": "Rp. 8.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Jeruk",
+    "price": "Rp. 5.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Teh",
+    "price": "Rp. 5.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Kopi Hitam",
+    "price": "Rp. 5.000,-",
+    "kind": "drink"
+   },
+   {
+    "item": "Kopi Susu",
+    "price": "Rp. 5.000,-",
+    "kind": "drink"
+   }
+  ]
+ },
+ {
+  "id": "c06",
+  "file": "photos/c06.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c06"
+  },
+  "is_menu": true,
+  "turn": 0,
+  "tags": [
+   "printed"
+  ],
+  "items": [
+   {
+    "item": "Pindang Patin",
+    "price": "Rp. 25.000",
+    "kind": "food"
+   },
+   {
+    "item": "Pindang Patin Sungai",
+    "price": "Rp. 70.000",
+    "kind": "food"
+   },
+   {
+    "item": "Pindang Baung",
+    "price": "Rp. 50.000",
+    "kind": "food"
+   },
+   {
+    "item": "Pindang Gabus",
+    "price": "Rp. 50.000",
+    "kind": "food"
+   },
+   {
+    "item": "Pindang Tapa",
+    "price": "Rp. 70.000",
+    "kind": "food"
+   },
+   {
+    "item": "Pindang Serangat",
+    "price": "Rp. 70.000",
+    "kind": "food"
+   },
+   {
+    "item": "Pindang Tulang",
+    "price": "Rp. 40.000",
+    "kind": "food"
+   },
+   {
+    "item": "Pindang Udang",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Pindang Tembakang",
+    "price": null,
+    "kind": "food"
+   }
+  ]
+ },
+ {
+  "id": "c07",
+  "file": "photos/c07.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c07"
+  },
+  "is_menu": true,
+  "turn": 0,
+  "tags": [
+   "printed",
+   "glare",
+   "handwritten_marks",
+   "price_ranges"
+  ],
+  "items": [
+   {
+    "item": "Ikan Kakap Merah",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Kakap Putih",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Bawal",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Krapu",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Kembung",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Gurameh",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Paket + Nasi",
+    "price": "25k",
+    "kind": "food"
+   },
+   {
+    "item": "Cumi Goreng Tepung",
+    "price": "40k",
+    "kind": "food"
+   },
+   {
+    "item": "Cumi Asam Manis",
+    "price": "40k",
+    "kind": "food"
+   },
+   {
+    "item": "Cumi Saos Tiram",
+    "price": "40k",
+    "kind": "food"
+   },
+   {
+    "item": "Cumi Saos Padang",
+    "price": "40k",
+    "kind": "food"
+   },
+   {
+    "item": "Udang Goreng Tepung",
+    "price": "50k",
+    "kind": "food"
+   },
+   {
+    "item": "Udang Asam Manis",
+    "price": "50k",
+    "kind": "food"
+   },
+   {
+    "item": "Udang Saos Tiram",
+    "price": "50k",
+    "kind": "food"
+   },
+   {
+    "item": "Udang Saos Padang",
+    "price": "50k",
+    "kind": "food"
+   },
+   {
+    "item": "Kepiting Asam Manis",
+    "price": "75k",
+    "kind": "food"
+   },
+   {
+    "item": "Kepiting Saos Tiram",
+    "price": "75k",
+    "kind": "food"
+   },
+   {
+    "item": "Kepiting Saos Padang",
+    "price": "75k",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Bakar + Nasi",
+    "price": "25k",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Goreng + Nasi",
+    "price": "25k",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Goreng Seafood",
+    "price": "20k",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Goreng Biasa",
+    "price": "15k",
+    "kind": "food"
+   },
+   {
+    "item": "Kupat Tahu",
+    "price": "12k",
+    "kind": "food"
+   },
+   {
+    "item": "Kupat Pecel",
+    "price": "12k",
+    "kind": "food"
+   },
+   {
+    "item": "Pecel",
+    "price": "10k",
+    "kind": "food"
+   },
+   {
+    "item": "Bakso",
+    "price": "17k",
+    "kind": "food"
+   },
+   {
+    "item": "Mieso",
+    "price": "20k",
+    "kind": "food"
+   },
+   {
+    "item": "Mie Ayam",
+    "price": "15k",
+    "kind": "food"
+   },
+   {
+    "item": "Soto",
+    "price": "15k",
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng + Telor",
+    "price": "15k",
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng + Telor",
+    "price": "15k",
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng",
+    "price": "10k",
+    "kind": "food"
+   },
+   {
+    "item": "Mie Rebus",
+    "price": "10k",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Putih",
+    "price": "5k",
+    "kind": "food"
+   },
+   {
+    "item": "Mendoan",
+    "price": "5k",
+    "kind": "food"
+   },
+   {
+    "item": "Cah Kangkung",
+    "price": "10k",
+    "kind": "food"
+   },
+   {
+    "item": "Es Kelapa",
+    "price": "15k",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Jeruk",
+    "price": "7k",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Kopi",
+    "price": "7k",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Susu",
+    "price": "7k",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Teh",
+    "price": "5k",
+    "kind": "drink"
+   },
+   {
+    "item": "Kopi",
+    "price": "5k",
+    "kind": "drink"
+   },
+   {
+    "item": "Jeruk Anget",
+    "price": "5k",
+    "kind": "drink"
+   },
+   {
+    "item": "Teh Anget",
+    "price": "5k",
+    "kind": "drink"
+   }
+  ]
+ },
+ {
+  "id": "c14",
+  "file": "photos/c14.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c14"
+  },
+  "is_menu": true,
+  "turn": 0,
+  "tags": [
+   "printed",
+   "glare"
+  ],
+  "items": [
+   {
+    "item": "Soto Tangkar",
+    "price": "Rp 10.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Ayam",
+    "price": "Rp 10.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Daging",
+    "price": "Rp 12.000",
+    "kind": "food"
+   },
+   {
+    "item": "Sate Kuah",
+    "price": "Rp 12.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Tangkar + Nasi",
+    "price": "Rp 13.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Tangkar + Lontong",
+    "price": "Rp 13.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Ayam + Nasi",
+    "price": "Rp 13.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Ayam + Lontong",
+    "price": "Rp 13.000",
+    "kind": "food"
+   },
+   {
+    "item": "Sate Kuah + Nasi",
+    "price": "Rp 15.000",
+    "kind": "food"
+   },
+   {
+    "item": "Sate Kuah + Lontong",
+    "price": "Rp 15.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Daging + Nasi",
+    "price": "Rp 15.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Daging + Lontong",
+    "price": "Rp 15.000",
+    "kind": "food"
+   }
+  ]
+ },
+ {
+  "id": "c14s",
+  "file": "photos/c14s.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c14"
+  },
+  "is_menu": true,
+  "turn": 270,
+  "tags": [
+   "printed",
+   "glare",
+   "sideways"
+  ],
+  "items": [
+   {
+    "item": "Soto Tangkar",
+    "price": "Rp 10.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Ayam",
+    "price": "Rp 10.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Daging",
+    "price": "Rp 12.000",
+    "kind": "food"
+   },
+   {
+    "item": "Sate Kuah",
+    "price": "Rp 12.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Tangkar + Nasi",
+    "price": "Rp 13.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Tangkar + Lontong",
+    "price": "Rp 13.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Ayam + Nasi",
+    "price": "Rp 13.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Ayam + Lontong",
+    "price": "Rp 13.000",
+    "kind": "food"
+   },
+   {
+    "item": "Sate Kuah + Nasi",
+    "price": "Rp 15.000",
+    "kind": "food"
+   },
+   {
+    "item": "Sate Kuah + Lontong",
+    "price": "Rp 15.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Daging + Nasi",
+    "price": "Rp 15.000",
+    "kind": "food"
+   },
+   {
+    "item": "Soto Daging + Lontong",
+    "price": "Rp 15.000",
+    "kind": "food"
+   }
+  ]
+ },
+ {
+  "id": "c03",
+  "file": "photos/c03.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c03"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c04",
+  "file": "photos/c04.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c04"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c08",
+  "file": "photos/c08.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c08"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c09",
+  "file": "photos/c09.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c09"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c10",
+  "file": "photos/c10.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c10"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c11",
+  "file": "photos/c11.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c11"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c12",
+  "file": "photos/c12.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c12"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c13",
+  "file": "photos/c13.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c13"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c15",
+  "file": "photos/c15.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c15"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c16",
+  "file": "photos/c16.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c16"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ },
+ {
+  "id": "c17",
+  "file": "photos/c17.jpg",
+  "source": {
+   "kind": "commons",
+   "commons": "c17"
+  },
+  "is_menu": false,
+  "turn": 0,
+  "tags": [
+   "not_a_menu"
+  ],
+  "items": []
+ }
+]

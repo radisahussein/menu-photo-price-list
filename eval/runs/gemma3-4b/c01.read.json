@@ -1,0 +1,229 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "NASGOR TELUR",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASGOR SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASGOR SAYI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASGOR KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASGOR IKAN TERI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE GORENG SAYI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE GORENG KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE KUAH SAYI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE KUAH SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE KUAH KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU GORENG SAYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU GORENG SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU GORENG KAMI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU KUAH SAYI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU KUAH SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU KUAH KAMI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "PANGSIT GORENG TUMIS",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "PANGSIT REBUS",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN GORENG SAYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN GORENG SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN GORENG SAYI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN KUAH SAYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN KUAH SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN KUAH SAYI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASI CAPCAY SAYI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASI CAPCAY SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASI CAPCAY KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "PuyuNGHAI",
+    "price": null,
+    "kind": "other"
+   },
+   {
+    "item": "AIR MINERAL",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "TEH BOTOL SOSRO",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "ES TEH Tawar",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "ES TEH MANIS",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "ES JELUBAB",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "ES TEH SUSU",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "ES CAPPUCINO",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "TEH MANIS PANAS",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "TEH Tawar PANAS",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "KOPI HITAM",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "CAPPUCINO PANAS",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "JUICE ALPUKAT",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "JUICE SIRSAK",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "JUICE WORTEL",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "JUICE MANGA",
+    "price": null,
+    "kind": "drink"
+   }
+  ]
+ },
+ "truncated": true,
+ "seconds": 39.546,
+ "inputTokens": 490,
+ "outputTokens": 1500,
+ "units": 97,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"NASGOR TELUR\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASGOR SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASGOR SAYI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASGOR KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASGOR IKAN TERI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE GORENG SAYI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE GORENG KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE KUAH SAYI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE KUAH SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE KUAH KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU GORENG SAYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU GORENG SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU GORENG KAMI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU KUAH SAYI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU KUAH SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU KUAH KAMI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PANGSIT GORENG TUMIS\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PANGSIT REBUS\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN GORENG SAYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN GORENG SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN GORENG SAYI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN KUAH SAYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN KUAH SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN KUAH SAYI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASI CAPCAY SAYI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASI CAPCAY SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASI CAPCAY KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PuyuNGHAI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"other\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"AIR MINERAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"TEH BOTOL SOSRO\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES TEH Tawar\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES TEH MANIS\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES JELUBAB\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES TEH SUSU\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"ES CAPPUCINO\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"TEH MANIS PANAS\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"TEH Tawar PANAS\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KOPI HITAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"CAPPUCINO PANAS\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"JUICE ALPUKAT\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"JUICE SIRSAK\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"JUICE WORTEL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"JUICE MANGA\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"JUICE PISANG\\\",\\n\""
+}

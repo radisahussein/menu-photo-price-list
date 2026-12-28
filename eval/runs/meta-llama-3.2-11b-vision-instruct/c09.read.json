@@ -1,0 +1,9 @@
+{
+ "error": "model answer has no JSON object",
+ "at": "2026-12-28T04:21:36.502Z",
+ "seconds": 8.536,
+ "rawText": "\"The image shows a menu for an Indonesian food stall. The menu items are:\\n\\n* Ikan Bakar: Rp. 25.000\\n* Ayam Goreng: Rp. 15.000\\n* Sayur Lodeh: Rp. 10.000\\n* Es Campur: Rp. 5.000\\n* Kopi Susu: Rp. 3.000\\n* Teh Manis: Rp. 2.000\\n* Nasi Putih: Rp. 1.000\\n\\nThe menu items are listed in the following order:\\n\\n* Ikan Bakar (Grilled Fish)\\n* Ayam Goreng (Fried Chicken)\\n* Sayur Lodeh (Vegetable Stew)\\n* Es Campur (Mixed Fruit Drink)\\n* Kopi Susu (Coffee with Milk)\\n* Teh Manis (Sweet Tea)\\n* Nasi Putih (White Rice)\\n\\nThe menu items are listed in a column on the left side of the image, with the prices listed in a row below each item. The menu items are written in Indonesian, and the prices are listed in Indonesian rupiah (Rp.). The menu items are categorized as \\\"food\\\" or \\\"drink\\\", and the orientation of the text is \\\"upright\\\".\"",
+ "inputTokens": 6613,
+ "outputTokens": 258,
+ "units": 46
+}

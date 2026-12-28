@@ -1,0 +1,15 @@
+{
+ "answer": {
+  "prices": [
+   "Rp. 25.000",
+   "15rb"
+  ]
+ },
+ "truncated": false,
+ "at": "2026-12-28T04:16:08.203Z",
+ "seconds": 1.476,
+ "inputTokens": 873,
+ "outputTokens": 23,
+ "units": 29,
+ "rawText": "\"{\\\"prices\\\": [\\\"Rp. 25.000\\\", \\\"15rb\\\"]}\""
+}

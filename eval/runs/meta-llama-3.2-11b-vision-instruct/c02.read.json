@@ -1,0 +1,9 @@
+{
+ "error": "model answer has no JSON object",
+ "at": "2026-12-27T08:28:45.399Z",
+ "seconds": 17.68,
+ "rawText": "\"The image shows a menu for an Indonesian food stall. The menu is written in Indonesian and includes various dishes and drinks. Here is a list of the menu items:\\n\\n* Makanan (Food)\\n\\t+ Nasi Telur: \\n\\t+ Nasgor Special: \\n\\t+ Nasgor Ayam: \\n\\t+ Nasgor Sapi: \\n\\t+ Nasgor Kambing: \\n\\t+ Nasi Goreng: \\n\\t+ Mie Goreng: \\n\\t+ Mie Kuah Ayam: \\n\\t+ Mie Kuah Kambing: \\n\\t+ G-Tiau Goreng Ayam: \\n\\t+ G-Tiau Goreng Sapi: \\n\\t+ G-Tiau Goreng Kambing: \\n\\t+ Nasi Goreng Ayam: \\n\\t+ Nasi Goreng Sapi: \\n\\t+ Nasi Goreng Kambing: \\n\\t+ Bihun Goreng Ayam: \\n\\t+ Bihun Goreng Sapi: \\n\\t+ Bihun Goreng Kambing: \\n\\t+ Bihun Kuah Ayam: \\n\\t+ Bihun Kuah Sapi: \\n\\t+ Bihun Kuah Kambing: \\n\\t+ Nasi Capcay Ayam: \\n\\t+ Nasi Capcay Sapi: \\n\\t+ Nasi Capcay Kambing: \\n\\t+ Puyunghai: \\n* Minuman (Drinks)\\n\\t+ Air Mineral: \\n\\t+ Teh Botol Sosro: \\n\\t+ Es Teh Tawar: \\n\\t+ Es Teh Manis: \\n\\t+ Es Jeruk: \\n\\t+ Es Susu: \\n\\t+ Es Teh Susu: \\n\\t+ Es Cappucino: \\n\\t+ Teh Manis Panas: \\n\\t+ Teh Tawar Panas: \\n\\t+ Kopi Hitam: \\n\\t+ Kopi Susu: \\n\\t+ Cappucino Panas: \\n\\t+ Juice Alpukat: \\n\\t+ Juice Sarsak: \\n\\t+ Juice Wortel: \\n\\t+ Juice Mangga: \\n\\t+ Juice Timun: \\n\\t+ Juice Melon: \\n* Other\\n\\t+ Nasi Ayam Goreng Sambal Bawang: \\n\\t+ Nasi Telor Dadar Sambal Bawang: \\n\\nNote: The prices are not visible in the image, so they are not included in the list.\"",
+ "inputTokens": 6613,
+ "outputTokens": 513,
+ "units": 61
+}

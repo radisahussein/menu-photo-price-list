@@ -1,0 +1,43 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Nasi Goreng",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Goreng",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Tempe Goreng",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Sayur Labu Siam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Kerupuk",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasi",
+    "price": null,
+    "kind": "other"
+   }
+  ]
+ },
+ "seconds": 20.035,
+ "inputTokens": 490,
+ "outputTokens": 221,
+ "units": 19,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Nasi Goreng\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Goreng\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Tempe Goreng\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sayur Labu Siam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kerupuk\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"other\\\"\\n    }\\n  ]\\n}\""
+}

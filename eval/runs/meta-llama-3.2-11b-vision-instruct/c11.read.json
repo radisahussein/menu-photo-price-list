@@ -1,0 +1,9 @@
+{
+ "error": "model answer has no JSON object",
+ "at": "2026-12-28T04:22:25.654Z",
+ "seconds": 7.247,
+ "rawText": "\"The image shows a photo of food containers on a table, with a menu or price list in the background. The menu is written in Indonesian and includes the following items:\\n\\n* Nasi Goreng: Rp. 15.000\\n* Nasi Uduk: Rp. 20.000\\n* Sate Ayam: Rp. 25.000\\n* Sate Kambing: Rp. 30.000\\n* Gado-Gado: Rp. 10.000\\n* Soto Ayam: Rp. 15.000\\n* Soto Kambing: Rp. 20.000\\n* Es Teler: Rp. 5.000\\n* Es Campur: Rp. 10.000\\n\\nThe menu is written in a clear and easy-to-read format, with each item listed on a separate line and the price next to it. The prices are all in Indonesian rupiah (Rp.) and range from 5,000 to 30,000.\\n\\nOverall, the menu appears to be a standard menu for a warung (food stall) in Indonesia, offering a variety of traditional dishes at reasonable prices.\"",
+ "inputTokens": 6613,
+ "outputTokens": 236,
+ "units": 44
+}

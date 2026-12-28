@@ -1,0 +1,58 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Nasi Goreng",
+    "price": "Rp. 30.000",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Rawon",
+    "price": "Rp. 30.000",
+    "kind": "food"
+   },
+   {
+    "item": "Tempe Goreng",
+    "price": "Rp. 20.000",
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng",
+    "price": "Rp. 25.000",
+    "kind": "food"
+   },
+   {
+    "item": "Gado-Gado",
+    "price": "Rp. 25.000",
+    "kind": "food"
+   },
+   {
+    "item": "Kerupuk Udang",
+    "price": "Rp. 15.000",
+    "kind": "other"
+   },
+   {
+    "item": "Teh",
+    "price": "Rp. 5.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Air Mineral",
+    "price": "Rp. 5.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Madu",
+    "price": "Rp. 5.000",
+    "kind": "other"
+   }
+  ]
+ },
+ "seconds": 24.543,
+ "inputTokens": 490,
+ "outputTokens": 392,
+ "units": 29,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Nasi Goreng\\\",\\n      \\\"price\\\": \\\"Rp. 30.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Rawon\\\",\\n      \\\"price\\\": \\\"Rp. 30.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Tempe Goreng\\\",\\n      \\\"price\\\": \\\"Rp. 20.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng\\\",\\n      \\\"price\\\": \\\"Rp. 25.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Gado-Gado\\\",\\n      \\\"price\\\": \\\"Rp. 25.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kerupuk Udang\\\",\\n      \\\"price\\\": \\\"Rp. 15.000\\\",\\n      \\\"kind\\\": \\\"other\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Teh\\\",\\n      \\\"price\\\": \\\"Rp. 5.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Air Mineral\\\",\\n      \\\"price\\\": \\\"Rp. 5.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Madu\\\",\\n      \\\"price\\\": \\\"Rp. 5.000\\\",\\n      \\\"kind\\\": \\\"other\\\"\\n    }\\n  ]\\n}\""
+}

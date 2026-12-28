@@ -1,0 +1,68 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Tutup",
+    "price": "Rp. 25.000",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Goreng",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Sate Ayam",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Sate Kambing",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Bakar",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Bakar",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Mie Kuah",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Kuning",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "Es Teh",
+    "price": null,
+    "kind": "drink"
+   },
+   {
+    "item": "Es Jeruk",
+    "price": null,
+    "kind": "drink"
+   }
+  ]
+ },
+ "seconds": 22.653,
+ "inputTokens": 490,
+ "outputTokens": 384,
+ "units": 29,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Tutup\\\",\\n      \\\"price\\\": \\\"Rp. 25.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Goreng\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Ayam\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Kambing\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ayam Bakar\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Bakar\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Kuah\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Kuning\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Teh\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Jeruk\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"drink\\\"\\n    }\\n  ]\\n}\""
+}

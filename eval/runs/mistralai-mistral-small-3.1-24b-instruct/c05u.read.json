@@ -1,0 +1,125 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Sop Tulang",
+    "price": "Rp. 40.000",
+    "kind": "food"
+   },
+   {
+    "item": "Gulai Pekhos Mujaer",
+    "price": "Rp. 40.000",
+    "kind": "food"
+   },
+   {
+    "item": "Khemas Ikan Mujair",
+    "price": "Rp. 40.000",
+    "kind": "food"
+   },
+   {
+    "item": "Tum/ Pepes Ikan Mujair",
+    "price": "Rp. 40.000",
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Bakar",
+    "price": "Rp. 35.000",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Bakar",
+    "price": "Rp. 35.000",
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Goreng",
+    "price": "Rp. 35.000",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Goreng",
+    "price": "Rp. 35.000",
+    "kind": "food"
+   },
+   {
+    "item": "Ayam Penyet",
+    "price": "Rp. 35.000",
+    "kind": "food"
+   },
+   {
+    "item": "Leleca Ikan Mujaer",
+    "price": "Rp. 35.000",
+    "kind": "food"
+   },
+   {
+    "item": "Sambal Mentah Ikan Mujaer",
+    "price": "Rp. 35.000",
+    "kind": "food"
+   },
+   {
+    "item": "Gah Kangkung",
+    "price": "Rp. 10.000",
+    "kind": "food"
+   },
+   {
+    "item": "Tahu Tempe",
+    "price": "Rp. 10.000",
+    "kind": "food"
+   },
+   {
+    "item": "Jus Al Puikat",
+    "price": "Rp. 10.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Jus Buah Naga",
+    "price": "Rp. 10.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Buah",
+    "price": "Rp. 10.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Ice Capuccino",
+    "price": "Rp. 8.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Hot Capuccino",
+    "price": "Rp. 8.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Jeruk",
+    "price": "Rp. 5.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Es Teh",
+    "price": "Rp. 5.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Kopi Hitam",
+    "price": "Rp. 5.000",
+    "kind": "drink"
+   },
+   {
+    "item": "Kopi Susu",
+    "price": "Rp. 5.000",
+    "kind": "drink"
+   }
+  ]
+ },
+ "truncated": false,
+ "at": "2026-12-27T08:23:32.905Z",
+ "seconds": 14.611,
+ "inputTokens": 1274,
+ "outputTokens": 866,
+ "units": 85,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Sop Tulang\\\",\\n      \\\"price\\\": \\\"Rp. 40.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Gulai Pekhos Mujaer\\\",\\n      \\\"price\\\": \\\"Rp. 40.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Khemas Ikan Mujair\\\",\\n      \\\"price\\\": \\\"Rp. 40.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Tum/ Pepes Ikan Mujair\\\",\\n      \\\"price\\\": \\\"Rp. 40.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Bakar\\\",\\n      \\\"price\\\": \\\"Rp. 35.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ayam Bakar\\\",\\n      \\\"price\\\": \\\"Rp. 35.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Goreng\\\",\\n      \\\"price\\\": \\\"Rp. 35.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ayam Goreng\\\",\\n      \\\"price\\\": \\\"Rp. 35.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ayam Penyet\\\",\\n      \\\"price\\\": \\\"Rp. 35.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Leleca Ikan Mujaer\\\",\\n      \\\"price\\\": \\\"Rp. 35.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sambal Mentah Ikan Mujaer\\\",\\n      \\\"price\\\": \\\"Rp. 35.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Gah Kangkung\\\",\\n      \\\"price\\\": \\\"Rp. 10.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Tahu Tempe\\\",\\n      \\\"price\\\": \\\"Rp. 10.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Jus Al Puikat\\\",\\n      \\\"price\\\": \\\"Rp. 10.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Jus Buah Naga\\\",\\n      \\\"price\\\": \\\"Rp. 10.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Buah\\\",\\n      \\\"price\\\": \\\"Rp. 10.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ice Capuccino\\\",\\n      \\\"price\\\": \\\"Rp. 8.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Hot Capuccino\\\",\\n      \\\"price\\\": \\\"Rp. 8.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Jeruk\\\",\\n      \\\"price\\\": \\\"Rp. 5.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Teh\\\",\\n      \\\"price\\\": \\\"Rp. 5.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kopi Hitam\\\",\\n      \\\"price\\\": \\\"Rp. 5.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kopi Susu\\\",\\n      \\\"price\\\": \\\"Rp. 5.000\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    }\\n  ]\\n}\""
+}

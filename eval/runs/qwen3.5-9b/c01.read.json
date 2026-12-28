@@ -1,0 +1,219 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "NASGOR TELUR",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASGOR SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASGOR AYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASGOR SAPI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASGOR KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASGOR IKAN TERI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE GORENG AYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE GORENG SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE GORENG SAPI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE GORENG KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE KUAH AYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE KUAH SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE KUAH SAPI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE KUAH KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU GORENG AYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU GORENG SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU GORENC SAPI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU GORENG KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU KUAH AYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU KUAH SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU KUAH SAPI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "KWETIAU KUAH KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE PANGSIT AYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE PANGSIT BAKSO",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "MIE PANGSIT GORENG",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "PANGSIT GORENG TUMIS",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "PANGSIT GORENG",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "PANGSIT REBUS",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN GORENG AYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN GORENG SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN GORENG SAPI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN GORENG KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN KUAH AYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN KUAH SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN KUAH SAPI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "BIHUN KUAH KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASI CAPCAY AYAM",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASI CAPCAY SPECIAL",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASI CAPCAY SAPI",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "NASI CAPCAY KAMBING",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "PUYUNGHAI",
+    "price": null,
+    "kind": "food"
+   }
+  ]
+ },
+ "truncated": true,
+ "seconds": 78.441,
+ "inputTokens": 991,
+ "outputTokens": 1500,
+ "units": 102,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"NASGOR TELUR\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASGOR SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASGOR AYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASGOR SAPI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASGOR KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASGOR IKAN TERI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE GORENG AYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE GORENG SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE GORENG SAPI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE GORENG KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE KUAH AYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE KUAH SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE KUAH SAPI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE KUAH KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU GORENG AYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU GORENG SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU GORENC SAPI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU GORENG KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU KUAH AYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU KUAH SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU KUAH SAPI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"KWETIAU KUAH KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE PANGSIT AYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE PANGSIT BAKSO\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"MIE PANGSIT GORENG\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PANGSIT GORENG TUMIS\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PANGSIT GORENG\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PANGSIT REBUS\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN GORENG AYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN GORENG SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN GORENG SAPI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN GORENG KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN KUAH AYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN KUAH SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN KUAH SAPI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"BIHUN KUAH KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASI CAPCAY AYAM\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASI CAPCAY SPECIAL\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASI CAPCAY SAPI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASI CAPCAY KAMBING\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PUYUNGHAI\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"NASI AYAM GORENG SAMBAL\\\",\\n      \\\"price\\\": null,\""
+}

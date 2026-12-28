@@ -1,0 +1,240 @@
+{
+ "answer": {
+  "is_menu": true,
+  "items": [
+   {
+    "item": "Ikan Kakap Merah",
+    "kind": "food",
+    "price": "40k-100k"
+   },
+   {
+    "item": "Ikan Kakap Putih",
+    "kind": "food",
+    "price": "40k-100k"
+   },
+   {
+    "item": "Ikan Bawal",
+    "kind": "food",
+    "price": "40k-100k"
+   },
+   {
+    "item": "Ikan Krapu",
+    "kind": "food",
+    "price": "40k-100k"
+   },
+   {
+    "item": "Ikan Kembung",
+    "kind": "food",
+    "price": "20k-100k"
+   },
+   {
+    "item": "Ikan Gurameh",
+    "kind": "food",
+    "price": "20k-100k"
+   },
+   {
+    "item": "Ikan Paket + Nasi",
+    "kind": "food",
+    "price": "25k"
+   },
+   {
+    "item": "Cumi Goreng Tepung + nasi",
+    "kind": "food",
+    "price": "40k"
+   },
+   {
+    "item": "Cumi Asam Manis + nasi",
+    "kind": "food",
+    "price": "40k"
+   },
+   {
+    "item": "Cumi Saos Tiram + nasi",
+    "kind": "food",
+    "price": "40k"
+   },
+   {
+    "item": "Cumi Saos Padang + nasi",
+    "kind": "food",
+    "price": "40k"
+   },
+   {
+    "item": "Udang Goreng Tepung + nasi",
+    "kind": "food",
+    "price": "50k"
+   },
+   {
+    "item": "Udang Asam Manis + nasi",
+    "kind": "food",
+    "price": "50k"
+   },
+   {
+    "item": "Udang Saos Tiram + nasi",
+    "kind": "food",
+    "price": "50k"
+   },
+   {
+    "item": "Udang Saos Padang + nasi",
+    "kind": "food",
+    "price": "50k"
+   },
+   {
+    "item": "Kepiting Asam Manis / 1/2kg",
+    "kind": "food",
+    "price": "75k"
+   },
+   {
+    "item": "Kepiting Saos Tiram / 1/2kg",
+    "kind": "food",
+    "price": "75k"
+   },
+   {
+    "item": "Kepiting Saos Padang / 1/2kg",
+    "kind": "food",
+    "price": "75k"
+   },
+   {
+    "item": "Ayam Bakar + Nasi",
+    "kind": "food",
+    "price": "25k"
+   },
+   {
+    "item": "Ayam Goreng + Nasi",
+    "kind": "food",
+    "price": "25k"
+   },
+   {
+    "item": "Nasi Goreng Seafood",
+    "kind": "food",
+    "price": "20k"
+   },
+   {
+    "item": "Nasi Goreng Biasa",
+    "kind": "food",
+    "price": "15k"
+   },
+   {
+    "item": "Kupat Tahu",
+    "kind": "food",
+    "price": "12k"
+   },
+   {
+    "item": "Kupat Pecel",
+    "kind": "food",
+    "price": "12k"
+   },
+   {
+    "item": "Pecel",
+    "kind": "food",
+    "price": "10k"
+   },
+   {
+    "item": "Bakso",
+    "kind": "food",
+    "price": "17k"
+   },
+   {
+    "item": "Mie So",
+    "kind": "food",
+    "price": "20k"
+   },
+   {
+    "item": "Mie Ayam",
+    "kind": "food",
+    "price": "15k"
+   },
+   {
+    "item": "Soto",
+    "kind": "food",
+    "price": "15k"
+   },
+   {
+    "item": "Mie Goreng + Telor",
+    "kind": "food",
+    "price": null
+   },
+   {
+    "item": "Mie Goreng + Telor",
+    "kind": "food",
+    "price": "10k"
+   },
+   {
+    "item": "Mie Goreng",
+    "kind": "food",
+    "price": "10k"
+   },
+   {
+    "item": "Mie Rebus",
+    "kind": "food",
+    "price": "10k"
+   },
+   {
+    "item": "Nasi Putih",
+    "kind": "food",
+    "price": "5k"
+   },
+   {
+    "item": "Mendoan",
+    "kind": "food",
+    "price": "5k"
+   },
+   {
+    "item": "Cah Kangkung",
+    "kind": "food",
+    "price": "10k"
+   },
+   {
+    "item": "Es Kelapa",
+    "kind": "drink",
+    "price": "15k"
+   },
+   {
+    "item": "Es Jeruk",
+    "kind": "drink",
+    "price": "7k"
+   },
+   {
+    "item": "Es Kopi",
+    "kind": "drink",
+    "price": "7k"
+   },
+   {
+    "item": "Es Susu",
+    "kind": "drink",
+    "price": "7k"
+   },
+   {
+    "item": "Es Teh",
+    "kind": "drink",
+    "price": "5k"
+   },
+   {
+    "item": "Kopi",
+    "kind": "drink",
+    "price": "5k"
+   },
+   {
+    "item": "Jeruk Anget",
+    "kind": "drink",
+    "price": "5k"
+   },
+   {
+    "item": "Teh Anget",
+    "kind": "drink",
+    "price": "5k"
+   },
+   {
+    "item": "Mie Goreng + Telor",
+    "kind": "food",
+    "price": null
+   }
+  ],
+  "orientation": "upright"
+ },
+ "truncated": false,
+ "at": "2026-12-27T08:19:51.830Z",
+ "seconds": 61.518,
+ "inputTokens": 2095,
+ "outputTokens": 1411,
+ "units": 161,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Ikan Kakap Merah\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"40k-100k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Kakap Putih\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"40k-100k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Bawal\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"40k-100k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Krapu\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"40k-100k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Kembung\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"20k-100k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Gurameh\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"20k-100k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Paket + Nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"25k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Cumi Goreng Tepung + nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"40k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Cumi Asam Manis + nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"40k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Cumi Saos Tiram + nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"40k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Cumi Saos Padang + nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"40k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Udang Goreng Tepung + nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"50k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Udang Asam Manis + nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"50k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Udang Saos Tiram + nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"50k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Udang Saos Padang + nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"50k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kepiting Asam Manis / 1/2kg\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"75k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kepiting Saos Tiram / 1/2kg\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"75k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kepiting Saos Padang / 1/2kg\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"75k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ayam Bakar + Nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"25k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ayam Goreng + Nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"25k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Goreng Seafood\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"20k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Goreng Biasa\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"15k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kupat Tahu\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"12k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kupat Pecel\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"12k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Pecel\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"10k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Bakso\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"17k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie So\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"20k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Ayam\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"15k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"15k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng + Telor\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": null\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng + Telor\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"10k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"10k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Rebus\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"10k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Putih\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"5k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mendoan\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"5k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Cah Kangkung\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"10k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Kelapa\\\",\\n      \\\"kind\\\": \\\"drink\\\",\\n      \\\"price\\\": \\\"15k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Jeruk\\\",\\n      \\\"kind\\\": \\\"drink\\\",\\n      \\\"price\\\": \\\"7k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Kopi\\\",\\n      \\\"kind\\\": \\\"drink\\\",\\n      \\\"price\\\": \\\"7k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Susu\\\",\\n      \\\"kind\\\": \\\"drink\\\",\\n      \\\"price\\\": \\\"7k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Teh\\\",\\n      \\\"kind\\\": \\\"drink\\\",\\n      \\\"price\\\": \\\"5k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kopi\\\",\\n      \\\"kind\\\": \\\"drink\\\",\\n      \\\"price\\\": \\\"5k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Jeruk Anget\\\",\\n      \\\"kind\\\": \\\"drink\\\",\\n      \\\"price\\\": \\\"5k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Teh Anget\\\",\\n      \\\"kind\\\": \\\"drink\\\",\\n      \\\"price\\\": \\\"5k\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng + Telor\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": null\\n    }\\n  ],\\n  \\\"orientation\\\": \\\"upright\\\"\\n}\""
+}

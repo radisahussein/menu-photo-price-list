@@ -1,0 +1,80 @@
+{
+ "answer": {
+  "is_menu": true,
+  "items": [
+   {
+    "item": "Soto Tangkar",
+    "kind": "food",
+    "price": "Rp 10.000"
+   },
+   {
+    "item": "Soto Ayam",
+    "kind": "food",
+    "price": "Rp 10.000"
+   },
+   {
+    "item": "Soto Daging",
+    "kind": "food",
+    "price": "Rp 12.000"
+   },
+   {
+    "item": "Sate Kuah",
+    "kind": "food",
+    "price": "Rp 12.000"
+   },
+   {
+    "item": "Soto Tangkar + Nasi",
+    "kind": "food",
+    "price": "Rp 13.000"
+   },
+   {
+    "item": "Soto Tangkar + Lontong",
+    "kind": "food",
+    "price": "Rp 13.000"
+   },
+   {
+    "item": "Soto Ayam + Nasi",
+    "kind": "food",
+    "price": "Rp 13.000"
+   },
+   {
+    "item": "Soto Ayam + Lontong",
+    "kind": "food",
+    "price": "Rp 13.000"
+   },
+   {
+    "item": "Sate Kuah + Nasi",
+    "kind": "food",
+    "price": "Rp 15.000"
+   },
+   {
+    "item": "Sate Kuah + Lontong",
+    "kind": "food",
+    "price": "Rp 15.000"
+   },
+   {
+    "item": "Soto Daging + Nasi",
+    "kind": "food",
+    "price": "Rp 15.000"
+   },
+   {
+    "item": "Soto Daging + Lontong",
+    "kind": "food",
+    "price": "Rp 15.000"
+   },
+   {
+    "item": "DAFTAR MENU KEDAI BAROKAH FIKRI",
+    "kind": "other",
+    "price": null
+   }
+  ],
+  "orientation": "upright"
+ },
+ "truncated": false,
+ "at": "2026-12-27T08:20:16.705Z",
+ "seconds": 24.858,
+ "inputTokens": 2095,
+ "outputTokens": 473,
+ "units": 88,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Soto Tangkar\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 10.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Ayam\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 10.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Daging\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 12.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Kuah\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 12.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Tangkar + Nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 13.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Tangkar + Lontong\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 13.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Ayam + Nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 13.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Ayam + Lontong\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 13.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Kuah + Nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 15.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Kuah + Lontong\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 15.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Daging + Nasi\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 15.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Soto Daging + Lontong\\\",\\n      \\\"kind\\\": \\\"food\\\",\\n      \\\"price\\\": \\\"Rp 15.000\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"DAFTAR MENU KEDAI BAROKAH FIKRI\\\",\\n      \\\"kind\\\": \\\"other\\\",\\n      \\\"price\\\": null\\n    }\\n  ],\\n  \\\"orientation\\\": \\\"upright\\\"\\n}\""
+}

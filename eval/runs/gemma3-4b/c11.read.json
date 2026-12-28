@@ -1,0 +1,28 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Nasi Ayam",
+    "price": "Rp. 25.000",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Ayam",
+    "price": "Rp. 25.000",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Ayam",
+    "price": "Rp. 25.000",
+    "kind": "food"
+   }
+  ]
+ },
+ "seconds": 20.003,
+ "inputTokens": 490,
+ "outputTokens": 151,
+ "units": 14,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Nasi Ayam\\\",\\n      \\\"price\\\": \\\"Rp. 25.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Ayam\\\",\\n      \\\"price\\\": \\\"Rp. 25.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Ayam\\\",\\n      \\\"price\\\": \\\"Rp. 25.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    }\\n  ]\\n}\""
+}

@@ -1,0 +1,43 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Nasi",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Ikan Bakar",
+    "price": "20rb",
+    "kind": "food"
+   },
+   {
+    "item": "Sayur",
+    "price": "5rb",
+    "kind": "food"
+   },
+   {
+    "item": "Kerupuk",
+    "price": "3rb",
+    "kind": "other"
+   },
+   {
+    "item": "Es Teh",
+    "price": "3rb",
+    "kind": "drink"
+   },
+   {
+    "item": "Es",
+    "price": "5rb",
+    "kind": "drink"
+   }
+  ]
+ },
+ "seconds": 20.422,
+ "inputTokens": 490,
+ "outputTokens": 227,
+ "units": 19,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Nasi\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Ikan Bakar\\\",\\n      \\\"price\\\": \\\"20rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sayur\\\",\\n      \\\"price\\\": \\\"5rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Kerupuk\\\",\\n      \\\"price\\\": \\\"3rb\\\",\\n      \\\"kind\\\": \\\"other\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Teh\\\",\\n      \\\"price\\\": \\\"3rb\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es\\\",\\n      \\\"price\\\": \\\"5rb\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    }\\n  ]\\n}\""
+}

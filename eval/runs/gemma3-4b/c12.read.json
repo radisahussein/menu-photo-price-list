@@ -1,0 +1,53 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "Nasi Uduk",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Ayam",
+    "price": "15rb",
+    "kind": "food"
+   },
+   {
+    "item": "Nasi Padang",
+    "price": "20rb",
+    "kind": "food"
+   },
+   {
+    "item": "Gorengan",
+    "price": "5rb",
+    "kind": "food"
+   },
+   {
+    "item": "Mie Goreng",
+    "price": "10rb",
+    "kind": "food"
+   },
+   {
+    "item": "Sate Ayam",
+    "price": "10rb",
+    "kind": "food"
+   },
+   {
+    "item": "Es Teh Manis",
+    "price": "5rb",
+    "kind": "drink"
+   },
+   {
+    "item": "Aqua",
+    "price": "3rb",
+    "kind": "other"
+   }
+  ]
+ },
+ "seconds": 21.269,
+ "inputTokens": 490,
+ "outputTokens": 302,
+ "units": 24,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"Nasi Uduk\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Ayam\\\",\\n      \\\"price\\\": \\\"15rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Nasi Padang\\\",\\n      \\\"price\\\": \\\"20rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Gorengan\\\",\\n      \\\"price\\\": \\\"5rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Mie Goreng\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Sate Ayam\\\",\\n      \\\"price\\\": \\\"10rb\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Es Teh Manis\\\",\\n      \\\"price\\\": \\\"5rb\\\",\\n      \\\"kind\\\": \\\"drink\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"Aqua\\\",\\n      \\\"price\\\": \\\"3rb\\\",\\n      \\\"kind\\\": \\\"other\\\"\\n    }\\n  ]\\n}\""
+}

@@ -1,0 +1,13 @@
+{
+ "answer": {
+  "is_menu": false,
+  "items": []
+ },
+ "truncated": false,
+ "at": "2026-12-28T04:21:27.950Z",
+ "seconds": 2.169,
+ "inputTokens": 6613,
+ "outputTokens": 42,
+ "units": 32,
+ "rawText": "\"The image shows a table with various dishes and drinks, but it does not appear to be a menu. Therefore, the response is:\\n\\n{\\n  \\\"is_menu\\\": false,\\n  \\\"items\\\": []\\n}\""
+}

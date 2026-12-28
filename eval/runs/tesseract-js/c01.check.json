@@ -1,0 +1,15 @@
+{
+ "answer": {
+  "prices": [
+   "8",
+   "5",
+   "8",
+   "2",
+   "08"
+  ]
+ },
+ "seconds": 7.225,
+ "inputTokens": 0,
+ "outputTokens": 0,
+ "units": 0
+}

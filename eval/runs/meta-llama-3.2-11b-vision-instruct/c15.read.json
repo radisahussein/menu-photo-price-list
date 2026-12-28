@@ -1,0 +1,9 @@
+{
+ "error": "model answer has no JSON object",
+ "at": "2026-12-28T04:23:23.816Z",
+ "seconds": 7.245,
+ "rawText": "\"The image shows a plate of food with various items on it. The plate is white with a brown line around the edge and contains a variety of dishes, including rice, vegetables, and what appears to be a type of fried food.\\n\\nHere is the list of menu items that can be read from the image:\\n\\n* Nasi Goreng: Rp. 15.000\\n* Sate Ayam: Rp. 20.000\\n* Gado-Gado: Rp. 10.000\\n* Soto Ayam: Rp. 25.000\\n* Es Teler: Rp. 5.000\\n* Kopi Susu: Rp. 3.000\\n* Teh Manis: Rp. 2.000\\n* Air Mineral: Rp. 1.000\\n\\nNote: The prices are in Indonesian Rupiah (Rp.) and the orientation of the text is upright.\\n\\nIs_menu: true\"",
+ "inputTokens": 6613,
+ "outputTokens": 189,
+ "units": 41
+}

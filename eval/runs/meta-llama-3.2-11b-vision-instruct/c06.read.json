@@ -1,0 +1,9 @@
+{
+ "error": "model answer has no JSON object",
+ "at": "2026-12-28T04:18:56.347Z",
+ "seconds": 5.194,
+ "rawText": "\"The image shows a menu with various food items. Here is the list of menu items:\\n\\n* PINDANG PATIN Rp. 25.000\\n* PINDANG PATIN SUNGAI Rp. 70.000\\n* PINDANG BAUNG Rp. 50.000\\n* PINDANG GABUS Rp. 50.000\\n* PINDANG TAPA Rp. 70.000\\n* PINDANG SERANGAT Rp. 70.000\\n* PINDANG TULANG Rp. 40.000\\n* PINDANG UDANG\\n* PINDANG TEMBAKANG\\n\\nAll items are food. The orientation of the text is upright.\"",
+ "inputTokens": 6613,
+ "outputTokens": 145,
+ "units": 39
+}

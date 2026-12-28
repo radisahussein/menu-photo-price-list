@@ -1,0 +1,58 @@
+{
+ "answer": {
+  "is_menu": true,
+  "orientation": "upright",
+  "items": [
+   {
+    "item": "PINDANG PATIN",
+    "price": "Rp. 25.000",
+    "kind": "food"
+   },
+   {
+    "item": "PINDANG PATIN SUNGAI",
+    "price": "Rp. 70.000",
+    "kind": "food"
+   },
+   {
+    "item": "PINDANG BAUNG",
+    "price": "Rp. 50.000",
+    "kind": "food"
+   },
+   {
+    "item": "PINDANG GABUS",
+    "price": "Rp. 50.000",
+    "kind": "food"
+   },
+   {
+    "item": "PINDANG TAPA",
+    "price": "Rp. 70.000",
+    "kind": "food"
+   },
+   {
+    "item": "PINDANG SERANGAT",
+    "price": "Rp. 70.000",
+    "kind": "food"
+   },
+   {
+    "item": "PINDANG TULANG",
+    "price": "Rp. 40.000",
+    "kind": "food"
+   },
+   {
+    "item": "PINDANG UDANG",
+    "price": null,
+    "kind": "food"
+   },
+   {
+    "item": "PINDANG TEMBAKANG",
+    "price": null,
+    "kind": "food"
+   }
+  ]
+ },
+ "seconds": 23.636,
+ "inputTokens": 490,
+ "outputTokens": 399,
+ "units": 29,
+ "rawText": "\"{\\n  \\\"is_menu\\\": true,\\n  \\\"orientation\\\": \\\"upright\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"item\\\": \\\"PINDANG PATIN\\\",\\n      \\\"price\\\": \\\"Rp. 25.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG PATIN SUNGAI\\\",\\n      \\\"price\\\": \\\"Rp. 70.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG BAUNG\\\",\\n      \\\"price\\\": \\\"Rp. 50.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG GABUS\\\",\\n      \\\"price\\\": \\\"Rp. 50.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG TAPA\\\",\\n      \\\"price\\\": \\\"Rp. 70.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG SERANGAT\\\",\\n      \\\"price\\\": \\\"Rp. 70.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG TULANG\\\",\\n      \\\"price\\\": \\\"Rp. 40.000\\\",\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG UDANG\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    },\\n    {\\n      \\\"item\\\": \\\"PINDANG TEMBAKANG\\\",\\n      \\\"price\\\": null,\\n      \\\"kind\\\": \\\"food\\\"\\n    }\\n  ]\\n}\""
+}

@@ -1,0 +1,21 @@
+{
+  "name": "menu-photo-price-list",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./public" },
+  "ai": { "binding": "AI" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "menu-photo-price-list", "database_id": "REPLACE_AT_GO_LIVE", "migrations_dir": "migrations" }
+  ],
+  "routes": [{ "pattern": "menu.radisa.cc", "custom_domain": true }],
+  "vars": {
+    "READ_MODEL": "@cf/google/gemma-4-26b-a4b-it",
+    "CHECK_MODEL": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "POOL_UNITS": "1000",
+    "PUBLIC_DAILY": "7",
+    "VISITOR_DAILY": "5",
+    "REPO_URL": "https://github.com/radisahussein/menu-photo-price-list",
+    "CHEAP_EATS_URL": "https://cheapeats.radisa.cc"
+  }
+}
